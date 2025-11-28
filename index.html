@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pobblyboo</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&family=Quicksand:wght@300;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;padding:0;font-family:'Quicksand',sans-serif;background:linear-gradient(180deg,#ffd6eb,#e9d7ff,#cdebff);overflow-x:hidden}
+#loader{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#ffd6eb;z-index:9999}
+#loader img{width:200px;opacity:0;animation:fadeIn .8s forwards, float 3s infinite ease-in-out .8s}
+@keyframes fadeIn{to{opacity:1}}@keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-12px)}100%{transform:translateY(0)}}
+#menuBtn{position:fixed;top:20px;right:20px;padding:12px 20px;border-radius:50px;background:#fff;font-family:'Baloo 2';z-index:20;cursor:pointer}
+#panel{position:fixed;right:0;top:0;width:260px;height:100%;background:rgba(255,255,255,.9);padding:30px;display:none;z-index:19}
+#panel a{display:block;margin:10px 0;font-family:'Baloo 2';color:#444;text-decoration:none}
+header{text-align:center;padding:120px 20px 60px}
+.logo{width:260px;animation:float 6s infinite ease-in-out}
+.mint{overflow:hidden;color:#fff;font-family:'Baloo 2';font-size:20px;height:26px;margin-bottom:15px}
+.mint div{white-space:nowrap;animation:marq 12s linear infinite}
+@keyframes marq{0%{transform:translateX(100%)}100%{transform:translateX(-100%)}}
+.card{width:90%;max-width:850px;margin:40px auto;padding:30px;border-radius:30px;background:rgba(255,255,255,.7);backdrop-filter:blur(16px)}
+.gallery{overflow:hidden;border-radius:20px}
+.track{display:flex;gap:20px;will-change:transform}
+.track img{width:240px;height:240px;border-radius:20px;object-fit:cover}
+.pill{padding:10px 20px;background:#fff;border-radius:50px;text-decoration:none;color:#444;margin:5px;display:inline-block}
+</style></head><body>
+<div id="loader"><img src="https://i.ibb.co.com/sp3Vg2Bx/Picsart-25-11-28-09-00-25-599.png"></div>
+<div id="menuBtn">MENU</div>
+<div id="panel"><a href="#lore">Lore</a><a href="#vision">Vision</a><a href="#mission">Mission</a><a href="#values">Values</a><a href="#gallery">Gallery</a><a href="#logo">Logo</a><a href="#about">About</a><a href="#social">Social</a></div>
+<header><div class="mint"><div>• MINTING SOON • MINTING SOON • MINTING SOON •</div></div>
+<img class="logo" src="https://i.ibb.co.com/sp3Vg2Bx/Picsart-25-11-28-09-00-25-599.png"><p>The cutest underwater pastel world.</p></header>
+<section id="lore" class="card"><h2>Lore</h2><p>Pobblyboo was born from glowing bubbles deep in the sea.</p></section>
+<section id="vision" class="card"><h2>Vision</h2><p>To become the largest whimsical underwater IP.</p></section>
+<section id="mission" class="card"><h2>Mission</h2><p>Building a strong IP world with community-powered storytelling.</p></section>
+<section id="values" class="card"><h2>Values</h2><p>Cuteness. Whimsy. Hope. Community. Creativity.</p></section>
+<section id="gallery" class="card"><h2>Gallery</h2>
+<div class="gallery" id="wrap"><div class="track" id="track">
+<img src="https://i.ibb.co.com/Wp3NN2KL/Picsart-25-11-28-09-59-32-853.jpg">
+<img src="https://i.ibb.co.com/Z6V8WBbS/Picsart-25-11-28-09-59-58-427.jpg">
+<img src="https://i.ibb.co.com/LDjRTrmX/Picsart-25-11-28-10-00-28-484.jpg">
+<img src="https://i.ibb.co.com/Jjf4cF5Z/Picsart-25-11-28-10-01-25-482.jpg">
+<img src="https://i.ibb.co.com/zWcTTNFp/Picsart-25-11-28-10-00-56-851.jpg">
+</div></div></section>
+<section id="logo" class="card" style="text-align:center"><h2>Logo</h2><img style="width:200px" src="https://i.ibb.co.com/sp3Vg2Bx/Picsart-25-11-28-09-00-25-599.png"></section>
+<section id="about" class="card"><h2>About</h2><p>Pobblyboo is a pastel fantasy universe.</p></section>
+<section id="social" class="card"><h2>Social</h2>
+<a class="pill" href="https://tiktok.com/@pobblyboo">TikTok</a>
+<a class="pill" href="https://x.com/pobblyboo">X</a>
+<a class="pill" href="https://youtube.com/@pobblyboo">YouTube</a>
+<a class="pill" href="https://warpcast.com/pobblyboo">Farcaster</a>
+</section>
+<footer style="text-align:center;padding:20px;color:#444">© 2025 Pobblyboo</footer>
+<script>
+menuBtn.onclick=()=>panel.style.display=panel.style.display=="block"?"none":"block";
+let track=document.getElementById("track"),pos=0;
+function slide(){pos-=0.5;if(Math.abs(pos)>track.scrollWidth/2)pos=0;track.style.transform=`translateX(${pos}px)`;requestAnimationFrame(slide);}slide();
+window.onload=()=>setTimeout(()=>loader.style.display="none",600);
+</script></body></html>
